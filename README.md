@@ -3,7 +3,7 @@ KDE Plasma (Wayland / X11) 向けの右ダブルクリック起動カスタム�
 
 ## インストール（Debian / Ubuntu系）
 ```bash
-git clone https://github.com
+git clone https://github.com/norisior/right2click-launcher.git
 cd right2click-launcher
 ./install.sh
 ```

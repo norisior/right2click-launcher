@@ -7,17 +7,22 @@ from PyQt6.QtGui import QCursor, QIcon, QAction
 CDIR = os.path.expanduser("~/.config/right2click_launcher")
 CPATH = os.path.join(CDIR, "config.json")
 DEF = {
-    "columns": 3, "double_click_interval": 0.4,
+    "columns": 4, "double_click_interval": 0.4,
     "buttons": [
         {"name": "ブラウザ", "cmd": "xdg-open https://", "icon": "internet-web-browser"},
         {"name": "ファイル", "cmd": "dolphin", "icon": "system-file-manager"},
         {"name": "端末", "cmd": "konsole", "icon": "utilities-terminal"},
         {"name": "テキスト", "cmd": "kate", "icon": "kate"},
         {"name": "システム設定", "cmd": "systemsettings", "icon": "preferences-system"},
+        {"name": "電卓", "cmd": "kcalc", "icon": "accessories-calculator"},
+        {"name": "スクショ", "cmd": "spectacle", "icon": "spectacle"},
+        {"name": "画像ビューア", "cmd": "gwenview", "icon": "gwenview"},
+        {"name": "ダウンロード", "cmd": "dolphin ~/Downloads", "icon": "folder-download"},
+        {"name": "ドキュメント", "cmd": "dolphin ~/Documents", "icon": "folder-documents"},
+        {"name": "空きスロット", "cmd": "", "icon": "list-add"},
         {"name": "設定を編集", "cmd": f"kate {CPATH}", "icon": "configure"}
     ]
 }
-
 def load_cfg():
     os.makedirs(CDIR, exist_ok=True)
     if not os.path.exists(CPATH):
