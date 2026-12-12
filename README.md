@@ -29,6 +29,7 @@ cd right2click-launcher
 ```json
 {
     "columns": 4,
+    "rows": 4,
     "double_click_interval": 0.4,
     "buttons": [
         { "name": "Chrome", "cmd": "google-chrome", "icon": "google-chrome" },
@@ -39,6 +40,7 @@ cd right2click-launcher
 }
 ```
 - **`columns`**：横に並べるボタンの列数
+- **`rows`**：縦に並べるボタンの行数（`0` にするとボタン数に合わせて自動調整）
 - **`double_click_interval`**：右ダブルクリックと判定する最大間隔（秒）
 - **`buttons`**：`name`（表示名）、`cmd`（実行コマンド）、`icon`（テーマアイコン名または画像パス）
 
