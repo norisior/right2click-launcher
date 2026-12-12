@@ -31,7 +31,7 @@ cd right2click-launcher
     "columns": 4,
     "double_click_interval": 0.4,
     "buttons": [
-        { "name": "ブラウザ", "cmd": "google-chrome", "icon": "google-chrome" },
+        { "name": "Chrome", "cmd": "google-chrome", "icon": "google-chrome" },
         { "name": "ファイル", "cmd": "dolphin", "icon": "system-file-manager" },
         { "name": "よく使うフォルダ", "cmd": "dolphin ~/Downloads", "icon": "folder-download" },
         { "name": "設定を編集", "cmd": "kate ~/.config/right2click_launcher/config.json", "icon": "configure" }
