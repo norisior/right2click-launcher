@@ -7,9 +7,10 @@ from PyQt6.QtGui import QCursor, QIcon, QAction
 CDIR = os.path.expanduser("~/.config/right2click_launcher")
 CPATH = os.path.join(CDIR, "config.json")
 DEF = {
-    "columns": 4, "double_click_interval": 0.4,
+    "columns": 4,
+    "double_click_interval": 0.4,
     "buttons": [
-        {"name": "ブラウザ", "cmd": "xdg-open https://", "icon": "internet-web-browser"},
+        {"name": "Chrome", "cmd": "google-chrome", "icon": "google-chrome"},
         {"name": "ファイル", "cmd": "dolphin", "icon": "system-file-manager"},
         {"name": "端末", "cmd": "konsole", "icon": "utilities-terminal"},
         {"name": "テキスト", "cmd": "kate", "icon": "kate"},
@@ -19,7 +20,11 @@ DEF = {
         {"name": "画像ビューア", "cmd": "gwenview", "icon": "gwenview"},
         {"name": "ダウンロード", "cmd": "dolphin ~/Downloads", "icon": "folder-download"},
         {"name": "ドキュメント", "cmd": "dolphin ~/Documents", "icon": "folder-documents"},
-        {"name": "空きスロット", "cmd": "", "icon": "list-add"},
+        {"name": "空きスロット1", "cmd": "", "icon": "list-add"},
+        {"name": "空きスロット2", "cmd": "", "icon": "list-add"},
+        {"name": "空きスロット3", "cmd": "", "icon": "list-add"},
+        {"name": "空きスロット4", "cmd": "", "icon": "list-add"},
+        {"name": "空きスロット5", "cmd": "", "icon": "list-add"},
         {"name": "設定を編集", "cmd": f"kate {CPATH}", "icon": "configure"}
     ]
 }
