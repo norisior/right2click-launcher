@@ -8,6 +8,7 @@ CDIR = os.path.expanduser("~/.config/right2click_launcher")
 CPATH = os.path.join(CDIR, "config.json")
 DEF = {
     "columns": 4,
+    "rows": 4,
     "double_click_interval": 0.4,
     "buttons": [
         {"name": "Chrome", "cmd": "google-chrome", "icon": "google-chrome"},
